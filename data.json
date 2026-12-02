@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-01T13:03:23.351Z",
+  "fetchedAt": "2026-12-02T05:03:23.541Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -819,29 +819,6 @@
       }
     },
     {
-      "id": "6acc33149878872a9639e8a4",
-      "date": "2026-12-04T22:00:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68b5d99c1348fa686c13b7ad",
-        "pid": 3674,
-        "name": "מ.כ. גליל גולן צפון",
-        "goals": null
-      },
-      "away": {
-        "id": "68b5d99c1348fa686c13b81f",
-        "pid": 1232,
-        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
-        "goals": null
-      },
-      "ifa": {
-        "date": "2026-12-05",
-        "time": null,
-        "venue": null
-      }
-    },
-    {
       "id": "6acc33149878872a9639e8a8",
       "date": "2026-12-04T22:00:00.000Z",
       "round": 6,
@@ -965,6 +942,29 @@
         "pid": 5444,
         "name": "בני סכנין",
         "goals": null
+      }
+    },
+    {
+      "id": "6acc33149878872a9639e8a4",
+      "date": "2026-12-08T17:30:00.000Z",
+      "round": 6,
+      "finished": false,
+      "home": {
+        "id": "68b5d99c1348fa686c13b7ad",
+        "pid": 3674,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68b5d99c1348fa686c13b81f",
+        "pid": 1232,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      },
+      "ifa": {
+        "date": "2026-12-05",
+        "time": null,
+        "venue": null
       }
     },
     {
