@@ -14,7 +14,7 @@ SUMMARY:🏆 גביע: גליל גולן צפון נגד ראמה 10:0 (ב
  ית)
 DTSTART:20261010T115000Z
 DTEND:20261010T132000Z
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:גביע\, סיבוב א
 END:VEVENT
 BEGIN:VEVENT
@@ -34,7 +34,7 @@ SUMMARY:🏆 גביע: גליל גולן צפון נגד מכבי צור ש
  לום ק. ביאליק 0:4 (בית)
 DTSTART:20261028T180000Z
 DTEND:20261028T193000Z
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:גביע\, סיבוב ב
 END:VEVENT
 BEGIN:VEVENT
@@ -73,7 +73,7 @@ SUMMARY:⚽ גליל גולן צפון נגד מכבי צור שלום ק.
  ביאליק (בית)
 DTSTART:20261208T173000Z
 DTEND:20261208T190000Z
-LOCATION:צפת
+LOCATION:קרית שמונה סינטטי חדש
 DESCRIPTION:מחזור 6
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -88,7 +88,7 @@ SUMMARY:⚽ גליל גולן צפון נגד הפועל עירוני כר
  מיאל (בית) | מועד משוער
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 4\nמועד משוער: השעה טרם פורסמה
   והיום עוד יכול לזוז. היומן יתעדכן לבד\nלפ
  י אתר ההתאחדות: המשחק נדחה משבת 14/11 לשבת 21
@@ -111,7 +111,7 @@ SUMMARY:⚽ גליל גולן צפון נגד הפועל גלבוע (בית
  ) | מועד משוער
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 8\nמועד משוער: השעה טרם פורסמה
   והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -132,7 +132,7 @@ SUMMARY:⚽ גליל גולן צפון נגד הפועל קש (בית) | מ
  ועד משוער
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 10\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -153,7 +153,7 @@ SUMMARY:⚽ גליל גולן צפון נגד אהלי טמרה (בית) |
  מועד משוער
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 12\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -174,7 +174,7 @@ SUMMARY:⚽ גליל גולן צפון נגד חיפה רובי שפירא
  (בית) | מועד משוער
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 14\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -225,7 +225,7 @@ SUMMARY:⚽ גליל גולן צפון נגד הפועל מגדל העמק
  (בית) | מועד משוער
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 20\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -246,7 +246,7 @@ SUMMARY:⚽ גליל גולן צפון נגד הפועל עפולה (בית
  ) | מועד משוער
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 22\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -267,7 +267,7 @@ SUMMARY:⚽ גליל גולן צפון נגד הפועל מ.א. משגב (
  בית) | מועד משוער
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 24\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -288,7 +288,7 @@ SUMMARY:⚽ גליל גולן צפון נגד מכבי עספיא (בית)
  | מועד משוער
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 26\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -309,7 +309,7 @@ SUMMARY:⚽ גליל גולן צפון נגד הפ׳ רמות מנשה מג
  ידו (בית) | מועד משוער
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 28\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
@@ -330,7 +330,7 @@ SUMMARY:⚽ גליל גולן צפון נגד בני סכנין (בית) |
  מועד משוער
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
-LOCATION:צפת
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 30\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
