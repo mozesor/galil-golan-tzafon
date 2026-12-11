@@ -14,9 +14,9 @@
   "league": {
     "id": 1259,
     "name": "ליגת ילדים ב' חוף",
-    "currentRound": 4
+    "currentRound": 5
   },
-  "fetchedAt": "2026-12-10T18:48:32.247Z",
+  "fetchedAt": "2026-12-11T05:03:23.584Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -915,7 +915,7 @@
     },
     {
       "id": "6acc33149878872a9639e877",
-      "date": "2026-12-10T13:30:00.000Z",
+      "date": "2026-12-10T13:40:00.000Z",
       "round": 4,
       "finished": true,
       "home": {
