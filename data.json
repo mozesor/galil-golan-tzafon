@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 5
   },
-  "fetchedAt": "2026-12-11T05:03:23.584Z",
+  "fetchedAt": "2026-12-11T12:58:23.232Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -935,36 +935,36 @@
       "id": "6acc33149878872a9639e88d",
       "date": "2026-12-11T08:00:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7a6",
         "pid": 3681,
         "name": "מ.כ הפועל גלבוע צו פיוס",
-        "goals": null
+        "goals": 4
       },
       "away": {
         "id": "68b5d99c1348fa686c13b840",
         "pid": 4960,
         "name": "הפ' יוקנעם ארז צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": "6acc33149878872a9639e88a",
       "date": "2026-12-11T09:00:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68ccd7061b7b720e589f9e2a",
         "pid": 2126,
         "name": "הפועל מ.א. משגב צו פיוס",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68b5d99c1348fa686c13b882",
         "pid": 8016,
         "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -4986,6 +4986,19 @@
   "standings": [
     {
       "rank": 1,
+      "id": "68b5d99c1348fa686c13b7a6",
+      "name": "מ.כ הפועל גלבוע צו פיוס",
+      "games": 5,
+      "wins": 5,
+      "draws": 0,
+      "losses": 0,
+      "gf": 24,
+      "ga": 6,
+      "gd": 18,
+      "points": 15
+    },
+    {
+      "rank": 2,
       "id": "68b5d99c1348fa686c13b8a3",
       "name": "הפועל מטה אשר צו פיוס",
       "games": 6,
@@ -4998,7 +5011,20 @@
       "points": 13
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "id": "68b5d99c1348fa686c13b882",
+      "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+      "games": 6,
+      "wins": 4,
+      "draws": 1,
+      "losses": 1,
+      "gf": 21,
+      "ga": 9,
+      "gd": 12,
+      "points": 13
+    },
+    {
+      "rank": 4,
       "id": "68b5d99c1348fa686c13b812",
       "name": "ביתר נהריה צו פיוס",
       "games": 6,
@@ -5011,20 +5037,7 @@
       "points": 12
     },
     {
-      "rank": 3,
-      "id": "68b5d99c1348fa686c13b7a6",
-      "name": "מ.כ הפועל גלבוע צו פיוס",
-      "games": 4,
-      "wins": 4,
-      "draws": 0,
-      "losses": 0,
-      "gf": 20,
-      "ga": 5,
-      "gd": 15,
-      "points": 12
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "id": "68b5d99c1348fa686c13b7d9",
       "name": "בני סכנין",
       "games": 5,
@@ -5035,19 +5048,6 @@
       "ga": 13,
       "gd": 10,
       "points": 12
-    },
-    {
-      "rank": 5,
-      "id": "68b5d99c1348fa686c13b882",
-      "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-      "games": 5,
-      "wins": 3,
-      "draws": 1,
-      "losses": 1,
-      "gf": 18,
-      "ga": 8,
-      "gd": 10,
-      "points": 10
     },
     {
       "rank": 6,
@@ -5103,19 +5103,6 @@
     },
     {
       "rank": 10,
-      "id": "68b5d99c1348fa686c13b840",
-      "name": "הפ' יוקנעם ארז צו פיוס",
-      "games": 4,
-      "wins": 2,
-      "draws": 1,
-      "losses": 1,
-      "gf": 12,
-      "ga": 10,
-      "gd": 2,
-      "points": 7
-    },
-    {
-      "rank": 11,
       "id": "68b5d99c1348fa686c13b8a9",
       "name": "הפועל עפולה",
       "games": 5,
@@ -5124,6 +5111,19 @@
       "losses": 2,
       "gf": 16,
       "ga": 17,
+      "gd": -1,
+      "points": 7
+    },
+    {
+      "rank": 11,
+      "id": "68b5d99c1348fa686c13b840",
+      "name": "הפ' יוקנעם ארז צו פיוס",
+      "games": 5,
+      "wins": 2,
+      "draws": 1,
+      "losses": 2,
+      "gf": 13,
+      "ga": 14,
       "gd": -1,
       "points": 7
     },
@@ -5209,13 +5209,13 @@
       "rank": 18,
       "id": "68ccd7061b7b720e589f9e2a",
       "name": "הפועל מ.א. משגב צו פיוס",
-      "games": 3,
+      "games": 4,
       "wins": 0,
       "draws": 0,
-      "losses": 3,
-      "gf": 3,
-      "ga": 16,
-      "gd": -13,
+      "losses": 4,
+      "gf": 4,
+      "ga": 19,
+      "gd": -15,
       "points": 0
     },
     {
