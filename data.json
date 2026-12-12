@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 2
   },
-  "fetchedAt": "2026-12-12T03:10:49.502Z",
+  "fetchedAt": "2026-12-12T10:35:40.452Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -8886,12 +8886,12 @@
         "home": {
           "pid": 1117,
           "name": "מכבי חיפה אפרים",
-          "goals": null
+          "goals": 3
         },
         "away": {
           "pid": 1850,
           "name": "מכבי חיפה שמואל",
-          "goals": null
+          "goals": 6
         }
       },
       {
