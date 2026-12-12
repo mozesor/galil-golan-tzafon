@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 2
   },
-  "fetchedAt": "2026-12-12T10:35:40.452Z",
+  "fetchedAt": "2026-12-12T11:35:36.705Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -8902,12 +8902,12 @@
         "home": {
           "pid": 4666,
           "name": "בני יהודה ת'א",
-          "goals": null
+          "goals": 5
         },
         "away": {
           "pid": 2866,
           "name": "הפועל רעננה",
-          "goals": null
+          "goals": 3
         }
       },
       {
