@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 2
   },
-  "fetchedAt": "2026-12-12T12:43:26.018Z",
+  "fetchedAt": "2026-12-12T14:35:40.451Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -8936,12 +8936,12 @@
         "home": {
           "pid": 3502,
           "name": "איחוד צעירי איכסל סמיר",
-          "goals": null
+          "goals": 0
         },
         "away": {
           "pid": 1034,
           "name": "מכבי תא",
-          "goals": null
+          "goals": 16
         }
       },
       {
