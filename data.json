@@ -1,10 +1,10 @@
 {
   "rankChange": {
-    "from": 8,
-    "to": 9,
-    "points": 9,
+    "from": 9,
+    "to": 7,
+    "points": 10,
     "round": 6,
-    "at": "2026-12-10T18:48:32.247Z"
+    "at": "2026-12-12T17:38:27.689Z"
   },
   "me": {
     "id": "68b5d99c1348fa686c13b7ad",
@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 2
   },
-  "fetchedAt": "2026-12-12T17:33:22.301Z",
+  "fetchedAt": "2026-12-12T17:38:27.689Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -971,36 +971,36 @@
       "id": "6acc33149878872a9639e845",
       "date": "2026-12-12T15:00:00.000Z",
       "round": 2,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7d9",
         "pid": 5444,
         "name": "בני סכנין",
-        "goals": null
+        "goals": 8
       },
       "away": {
         "id": "68b5d99c1348fa686c13b87e",
         "pid": 6543,
         "name": "מכבי עספיא",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": "6acc33149878872a9639e87c",
       "date": "2026-12-12T15:00:00.000Z",
       "round": 4,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7ad",
         "pid": 3674,
         "name": "מ.כ. גליל גולן צפון",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68b5d99c1348fa686c13b82e",
         "pid": 5906,
         "name": "הפועל עירוני כרמיאל",
-        "goals": null
+        "goals": 1
       },
       "ifa": {
         "date": "2026-11-14",
@@ -4999,6 +4999,19 @@
     },
     {
       "rank": 2,
+      "id": "68b5d99c1348fa686c13b7d9",
+      "name": "בני סכנין",
+      "games": 6,
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "gf": 31,
+      "ga": 15,
+      "gd": 16,
+      "points": 15
+    },
+    {
+      "rank": 3,
       "id": "68b5d99c1348fa686c13b8a3",
       "name": "הפועל מטה אשר צו פיוס",
       "games": 6,
@@ -5011,7 +5024,7 @@
       "points": 13
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "68b5d99c1348fa686c13b882",
       "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
       "games": 6,
@@ -5024,7 +5037,7 @@
       "points": 13
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "68b5d99c1348fa686c13b812",
       "name": "ביתר נהריה צו פיוס",
       "games": 6,
@@ -5034,19 +5047,6 @@
       "gf": 27,
       "ga": 11,
       "gd": 16,
-      "points": 12
-    },
-    {
-      "rank": 5,
-      "id": "68b5d99c1348fa686c13b7d9",
-      "name": "בני סכנין",
-      "games": 5,
-      "wins": 4,
-      "draws": 0,
-      "losses": 1,
-      "gf": 23,
-      "ga": 13,
-      "gd": 10,
       "points": 12
     },
     {
@@ -5064,6 +5064,19 @@
     },
     {
       "rank": 7,
+      "id": "68b5d99c1348fa686c13b7ad",
+      "name": "מ.כ. גליל גולן צפון",
+      "games": 6,
+      "wins": 3,
+      "draws": 1,
+      "losses": 2,
+      "gf": 21,
+      "ga": 15,
+      "gd": 6,
+      "points": 10
+    },
+    {
+      "rank": 8,
       "id": "68b5d99c1348fa686c13b81f",
       "name": "מכבי צור שלום ק. ביאליק צו פיוס",
       "games": 5,
@@ -5076,7 +5089,7 @@
       "points": 9
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "68ccd70d1b7b720e589fa2bd",
       "name": "אהלי טמרה",
       "games": 5,
@@ -5086,19 +5099,6 @@
       "gf": 21,
       "ga": 14,
       "gd": 7,
-      "points": 9
-    },
-    {
-      "rank": 9,
-      "id": "68b5d99c1348fa686c13b7ad",
-      "name": "מ.כ. גליל גולן צפון",
-      "games": 5,
-      "wins": 3,
-      "draws": 0,
-      "losses": 2,
-      "gf": 20,
-      "ga": 14,
-      "gd": 6,
       "points": 9
     },
     {
@@ -5129,6 +5129,19 @@
     },
     {
       "rank": 12,
+      "id": "68b5d99c1348fa686c13b82e",
+      "name": "הפועל עירוני כרמיאל",
+      "games": 6,
+      "wins": 1,
+      "draws": 3,
+      "losses": 2,
+      "gf": 18,
+      "ga": 14,
+      "gd": 4,
+      "points": 6
+    },
+    {
+      "rank": 13,
       "id": "68b5d99c1348fa686c13b7a7",
       "name": "הפ' בית שאן מסילות יהודה עיני צו פיוס",
       "games": 4,
@@ -5141,7 +5154,7 @@
       "points": 6
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "68ccd70d1b7b720e589fa269",
       "name": "הפועל מגדל העמק צו פיוס",
       "games": 6,
@@ -5152,19 +5165,6 @@
       "ga": 38,
       "gd": -25,
       "points": 6
-    },
-    {
-      "rank": 14,
-      "id": "68b5d99c1348fa686c13b82e",
-      "name": "הפועל עירוני כרמיאל",
-      "games": 5,
-      "wins": 1,
-      "draws": 2,
-      "losses": 2,
-      "gf": 17,
-      "ga": 13,
-      "gd": 4,
-      "points": 5
     },
     {
       "rank": 15,
@@ -5194,19 +5194,6 @@
     },
     {
       "rank": 17,
-      "id": "68b5d99c1348fa686c13b87e",
-      "name": "מכבי עספיא",
-      "games": 2,
-      "wins": 0,
-      "draws": 0,
-      "losses": 2,
-      "gf": 3,
-      "ga": 14,
-      "gd": -11,
-      "points": 0
-    },
-    {
-      "rank": 18,
       "id": "68ccd7061b7b720e589f9e2a",
       "name": "הפועל מ.א. משגב צו פיוס",
       "games": 4,
@@ -5216,6 +5203,19 @@
       "gf": 4,
       "ga": 19,
       "gd": -15,
+      "points": 0
+    },
+    {
+      "rank": 18,
+      "id": "68b5d99c1348fa686c13b87e",
+      "name": "מכבי עספיא",
+      "games": 3,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "gf": 5,
+      "ga": 22,
+      "gd": -17,
       "points": 0
     },
     {

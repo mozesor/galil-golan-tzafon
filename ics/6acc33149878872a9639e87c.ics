@@ -11,17 +11,12 @@ BEGIN:VEVENT
 UID:6acc33149878872a9639e87c@galil-golan-tzafon
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ גליל גולן צפון נגד הפועל עירוני כר
- מיאל (בית)
+ מיאל 1:1 (בית)
 DTSTART:20261212T150000Z
 DTEND:20261212T163000Z
 LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 4\nלפי אתר ההתאחדות: המשחק נדח
  ה משבת 14/11 לשבת 21/11. השעה והמגרש יפורסמו ב
  המשך.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:משחק בעוד שעתיים
-TRIGGER:-PT2H
-END:VALARM
 END:VEVENT
 END:VCALENDAR
