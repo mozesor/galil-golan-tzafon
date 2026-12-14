@@ -14,9 +14,9 @@
   "league": {
     "id": 1259,
     "name": "ליגת ילדים ב' חוף",
-    "currentRound": 5
+    "currentRound": 6
   },
-  "fetchedAt": "2026-12-13T20:35:33.793Z",
+  "fetchedAt": "2026-12-14T05:03:24.886Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -9022,13 +9022,18 @@
         "home": {
           "pid": 5541,
           "name": "מכבי עמישב פת צו פיוס",
-          "goals": null
+          "goals": 1
         },
         "away": {
           "pid": 5012,
           "name": "הפועל מטה אשר צו פיוס",
-          "goals": null
-        }
+          "goals": 1
+        },
+        "et": [
+          3,
+          1
+        ],
+        "unofficial": true
       },
       {
         "id": "6b100d1d39d5a8649114ee92",
