@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-15T20:35:27.041Z",
+  "fetchedAt": "2026-12-16T05:03:26.281Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1063,26 +1063,8 @@
       }
     },
     {
-      "id": "6acc33149878872a9639e8b9",
-      "date": "2026-12-18T10:20:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68b5d99c1348fa686c13b845",
-        "pid": 2235,
-        "name": "הפועל קש",
-        "goals": null
-      },
-      "away": {
-        "id": "68b5d99c1348fa686c13b840",
-        "pid": 4960,
-        "name": "הפ' יוקנעם ארז צו פיוס",
-        "goals": null
-      }
-    },
-    {
       "id": "6acc33149878872a9639e8b1",
-      "date": "2026-12-18T22:00:00.000Z",
+      "date": "2026-12-18T07:00:00.000Z",
       "round": 7,
       "finished": false,
       "home": {
@@ -1101,6 +1083,24 @@
         "date": "2026-12-19",
         "time": null,
         "venue": null
+      }
+    },
+    {
+      "id": "6acc33149878872a9639e8b9",
+      "date": "2026-12-18T10:20:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68b5d99c1348fa686c13b845",
+        "pid": 2235,
+        "name": "הפועל קש",
+        "goals": null
+      },
+      "away": {
+        "id": "68b5d99c1348fa686c13b840",
+        "pid": 4960,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
       }
     },
     {
