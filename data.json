@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-16T12:33:24.877Z",
+  "fetchedAt": "2026-12-17T19:18:26.711Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1030,18 +1030,18 @@
       "id": "6acc33149878872a9639e8b4",
       "date": "2026-12-17T17:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7a6",
         "pid": 3681,
         "name": "מ.כ הפועל גלבוע צו פיוס",
-        "goals": null
+        "goals": 12
       },
       "away": {
         "id": "68b5d99c1348fa686c13b7ac",
         "pid": 3678,
         "name": "מכבי עתלית צו פיוס",
-        "goals": null
+        "goals": 2
       }
     },
     {
@@ -4988,14 +4988,14 @@
       "rank": 1,
       "id": "68b5d99c1348fa686c13b7a6",
       "name": "מ.כ הפועל גלבוע צו פיוס",
-      "games": 5,
-      "wins": 5,
+      "games": 6,
+      "wins": 6,
       "draws": 0,
       "losses": 0,
-      "gf": 24,
-      "ga": 6,
-      "gd": 18,
-      "points": 15
+      "gf": 36,
+      "ga": 8,
+      "gd": 28,
+      "points": 18
     },
     {
       "rank": 2,
@@ -5222,13 +5222,13 @@
       "rank": 19,
       "id": "68b5d99c1348fa686c13b7ac",
       "name": "מכבי עתלית צו פיוס",
-      "games": 5,
+      "games": 6,
       "wins": 0,
       "draws": 0,
-      "losses": 5,
-      "gf": 6,
-      "ga": 47,
-      "gd": -41,
+      "losses": 6,
+      "gf": 8,
+      "ga": 59,
+      "gd": -51,
       "points": 0
     }
   ],
