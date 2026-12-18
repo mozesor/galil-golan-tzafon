@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-18T11:08:38.553Z",
+  "fetchedAt": "2026-12-18T13:28:32.411Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1089,18 +1089,18 @@
       "id": "6acc33149878872a9639e8b9",
       "date": "2026-12-18T10:20:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b845",
         "pid": 2235,
         "name": "הפועל קש",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68b5d99c1348fa686c13b840",
         "pid": 4960,
         "name": "הפ' יוקנעם ארז צו פיוס",
-        "goals": null
+        "goals": 2
       }
     },
     {
@@ -5116,6 +5116,19 @@
     },
     {
       "rank": 11,
+      "id": "68b5d99c1348fa686c13b840",
+      "name": "הפ' יוקנעם ארז צו פיוס",
+      "games": 6,
+      "wins": 2,
+      "draws": 2,
+      "losses": 2,
+      "gf": 15,
+      "ga": 16,
+      "gd": -1,
+      "points": 8
+    },
+    {
+      "rank": 12,
       "id": "68b5d99c1348fa686c13b8a9",
       "name": "הפועל עפולה",
       "games": 5,
@@ -5124,19 +5137,6 @@
       "losses": 2,
       "gf": 16,
       "ga": 17,
-      "gd": -1,
-      "points": 7
-    },
-    {
-      "rank": 12,
-      "id": "68b5d99c1348fa686c13b840",
-      "name": "הפ' יוקנעם ארז צו פיוס",
-      "games": 5,
-      "wins": 2,
-      "draws": 1,
-      "losses": 2,
-      "gf": 13,
-      "ga": 14,
       "gd": -1,
       "points": 7
     },
@@ -5170,14 +5170,14 @@
       "rank": 15,
       "id": "68b5d99c1348fa686c13b845",
       "name": "הפועל קש",
-      "games": 5,
+      "games": 6,
       "wins": 1,
-      "draws": 0,
+      "draws": 1,
       "losses": 4,
-      "gf": 13,
-      "ga": 21,
+      "gf": 15,
+      "ga": 23,
       "gd": -8,
-      "points": 3
+      "points": 4
     },
     {
       "rank": 16,
