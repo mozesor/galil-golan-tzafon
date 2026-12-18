@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-18T13:28:32.411Z",
+  "fetchedAt": "2026-12-18T13:33:43.269Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1048,18 +1048,18 @@
       "id": "6acc33149878872a9639e8bc",
       "date": "2026-12-17T18:15:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68ccd70d1b7b720e589fa2bd",
         "pid": 3136,
         "name": "אהלי טמרה",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "id": "68b5d99c1348fa686c13b7a7",
         "pid": 6178,
         "name": "הפ' בית שאן מסילות יהודה עיני צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -5064,6 +5064,19 @@
     },
     {
       "rank": 7,
+      "id": "68b5d99c1348fa686c13b7a7",
+      "name": "הפ' בית שאן מסילות יהודה עיני צו פיוס",
+      "games": 6,
+      "wins": 4,
+      "draws": 0,
+      "losses": 2,
+      "gf": 20,
+      "ga": 20,
+      "gd": 0,
+      "points": 12
+    },
+    {
+      "rank": 8,
       "id": "68b5d99c1348fa686c13b888",
       "name": "מ.ס. חיפה רובי שפירא",
       "games": 5,
@@ -5076,7 +5089,7 @@
       "points": 10
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "68b5d99c1348fa686c13b81f",
       "name": "מכבי צור שלום ק. ביאליק צו פיוס",
       "games": 5,
@@ -5089,29 +5102,16 @@
       "points": 9
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "68ccd70d1b7b720e589fa2bd",
       "name": "אהלי טמרה",
-      "games": 5,
+      "games": 6,
       "wins": 3,
       "draws": 0,
-      "losses": 2,
+      "losses": 3,
       "gf": 21,
-      "ga": 14,
-      "gd": 7,
-      "points": 9
-    },
-    {
-      "rank": 10,
-      "id": "68b5d99c1348fa686c13b7a7",
-      "name": "הפ' בית שאן מסילות יהודה עיני צו פיוס",
-      "games": 5,
-      "wins": 3,
-      "draws": 0,
-      "losses": 2,
-      "gf": 19,
-      "ga": 20,
-      "gd": -1,
+      "ga": 15,
+      "gd": 6,
       "points": 9
     },
     {
