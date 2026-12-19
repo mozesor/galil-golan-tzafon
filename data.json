@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-18T13:33:43.269Z",
+  "fetchedAt": "2026-12-19T21:31:00.313Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1107,18 +1107,18 @@
       "id": "6acc33149878872a9639e8bd",
       "date": "2026-12-19T18:40:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7d9",
         "pid": 5444,
         "name": "בני סכנין",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68b5d99c1348fa686c13b888",
         "pid": 6896,
         "name": "מ.ס. חיפה רובי שפירא",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -5001,14 +5001,14 @@
       "rank": 2,
       "id": "68b5d99c1348fa686c13b7d9",
       "name": "בני סכנין",
-      "games": 6,
+      "games": 7,
       "wins": 5,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
-      "gf": 31,
-      "ga": 15,
+      "gf": 34,
+      "ga": 18,
       "gd": 16,
-      "points": 15
+      "points": 16
     },
     {
       "rank": 3,
@@ -5079,14 +5079,14 @@
       "rank": 8,
       "id": "68b5d99c1348fa686c13b888",
       "name": "מ.ס. חיפה רובי שפירא",
-      "games": 5,
+      "games": 6,
       "wins": 3,
-      "draws": 1,
+      "draws": 2,
       "losses": 1,
-      "gf": 21,
-      "ga": 12,
+      "gf": 24,
+      "ga": 15,
       "gd": 9,
-      "points": 10
+      "points": 11
     },
     {
       "rank": 9,
