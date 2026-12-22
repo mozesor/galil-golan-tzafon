@@ -101,12 +101,16 @@ BEGIN:VEVENT
 UID:6acc33149878872a9639e8cd@galil-golan-tzafon
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ גליל גולן צפון נגד הפועל גלבוע (בית
- ) | מועד משוער
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+ )
+DTSTART:20261228T173000Z
+DTEND:20261228T190000Z
 LOCATION:צפת או קרית שמונה
-DESCRIPTION:מחזור 8\nמועד משוער: השעה טרם פורסמה
-  והיום עוד יכול לזוז. היומן יתעדכן לבד
+DESCRIPTION:מחזור 8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6acc33149878872a9639e8de@galil-golan-tzafon
