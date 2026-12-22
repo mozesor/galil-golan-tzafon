@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-22T18:48:30.130Z",
+  "fetchedAt": "2026-12-22T19:03:33.481Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1161,18 +1161,18 @@
       "id": "6acc33149878872a9639e8af",
       "date": "2026-12-22T15:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b81f",
         "pid": 1232,
         "name": "מכבי צור שלום ק. ביאליק צו פיוס",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68b5d99c1348fa686c13b8a3",
         "pid": 5012,
         "name": "הפועל מטה אשר צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
