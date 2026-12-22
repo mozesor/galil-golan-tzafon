@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-22T19:03:33.481Z",
+  "fetchedAt": "2026-12-22T19:18:28.239Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1179,18 +1179,18 @@
       "id": "6acc33149878872a9639e8c2",
       "date": "2026-12-22T17:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7a7",
         "pid": 6178,
         "name": "הפ' בית שאן מסילות יהודה עיני צו פיוס",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "id": "68b5d99c1348fa686c13b7d9",
         "pid": 5444,
         "name": "בני סכנין",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -4986,6 +4986,19 @@
   "standings": [
     {
       "rank": 1,
+      "id": "68b5d99c1348fa686c13b7d9",
+      "name": "בני סכנין",
+      "games": 8,
+      "wins": 6,
+      "draws": 1,
+      "losses": 1,
+      "gf": 37,
+      "ga": 18,
+      "gd": 19,
+      "points": 19
+    },
+    {
+      "rank": 2,
       "id": "68b5d99c1348fa686c13b7a6",
       "name": "מ.כ הפועל גלבוע צו פיוס",
       "games": 6,
@@ -4996,19 +5009,6 @@
       "ga": 8,
       "gd": 28,
       "points": 18
-    },
-    {
-      "rank": 2,
-      "id": "68b5d99c1348fa686c13b7d9",
-      "name": "בני סכנין",
-      "games": 7,
-      "wins": 5,
-      "draws": 1,
-      "losses": 1,
-      "gf": 34,
-      "ga": 18,
-      "gd": 16,
-      "points": 16
     },
     {
       "rank": 3,
@@ -5079,13 +5079,13 @@
       "rank": 8,
       "id": "68b5d99c1348fa686c13b7a7",
       "name": "הפ' בית שאן מסילות יהודה עיני צו פיוס",
-      "games": 6,
+      "games": 7,
       "wins": 4,
       "draws": 0,
-      "losses": 2,
+      "losses": 3,
       "gf": 20,
-      "ga": 20,
-      "gd": 0,
+      "ga": 23,
+      "gd": -3,
       "points": 12
     },
     {
