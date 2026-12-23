@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-23T12:33:27.194Z",
+  "fetchedAt": "2026-12-23T21:18:31.946Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1197,18 +1197,18 @@
       "id": "6acc33149878872a9639e8c5",
       "date": "2026-12-23T16:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b840",
         "pid": 4960,
         "name": "הפ' יוקנעם ארז צו פיוס",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68b5d99c1348fa686c13b875",
         "pid": 4872,
         "name": "הפ' רמות מנשה מגידו",
-        "goals": null
+        "goals": 2
       }
     },
     {
@@ -5103,6 +5103,19 @@
     },
     {
       "rank": 10,
+      "id": "68b5d99c1348fa686c13b840",
+      "name": "הפ' יוקנעם ארז צו פיוס",
+      "games": 7,
+      "wins": 3,
+      "draws": 2,
+      "losses": 2,
+      "gf": 18,
+      "ga": 18,
+      "gd": 0,
+      "points": 11
+    },
+    {
+      "rank": 11,
       "id": "68ccd70d1b7b720e589fa2bd",
       "name": "אהלי טמרה",
       "games": 6,
@@ -5113,19 +5126,6 @@
       "ga": 15,
       "gd": 6,
       "points": 9
-    },
-    {
-      "rank": 11,
-      "id": "68b5d99c1348fa686c13b840",
-      "name": "הפ' יוקנעם ארז צו פיוס",
-      "games": 6,
-      "wins": 2,
-      "draws": 2,
-      "losses": 2,
-      "gf": 15,
-      "ga": 16,
-      "gd": -1,
-      "points": 8
     },
     {
       "rank": 12,
@@ -5183,13 +5183,13 @@
       "rank": 16,
       "id": "68b5d99c1348fa686c13b875",
       "name": "הפ' רמות מנשה מגידו",
-      "games": 6,
+      "games": 7,
       "wins": 0,
       "draws": 1,
-      "losses": 5,
-      "gf": 8,
-      "ga": 37,
-      "gd": -29,
+      "losses": 6,
+      "gf": 10,
+      "ga": 40,
+      "gd": -30,
       "points": 1
     },
     {
