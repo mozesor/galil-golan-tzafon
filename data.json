@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-25T05:03:28.034Z",
+  "fetchedAt": "2026-12-25T11:13:29.990Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1215,18 +1215,18 @@
       "id": "6acc33149878872a9639e8ca",
       "date": "2026-12-25T08:40:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7ac",
         "pid": 3678,
         "name": "מכבי עתלית צו פיוס",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68b5d99c1348fa686c13b87e",
         "pid": 6543,
         "name": "מכבי עספיא",
-        "goals": null
+        "goals": 6
       }
     },
     {
@@ -5181,6 +5181,19 @@
     },
     {
       "rank": 16,
+      "id": "68b5d99c1348fa686c13b87e",
+      "name": "מכבי עספיא",
+      "games": 5,
+      "wins": 1,
+      "draws": 0,
+      "losses": 4,
+      "gf": 11,
+      "ga": 28,
+      "gd": -17,
+      "points": 3
+    },
+    {
+      "rank": 17,
       "id": "68b5d99c1348fa686c13b875",
       "name": "הפ' רמות מנשה מגידו",
       "games": 7,
@@ -5191,19 +5204,6 @@
       "ga": 40,
       "gd": -30,
       "points": 1
-    },
-    {
-      "rank": 17,
-      "id": "68b5d99c1348fa686c13b87e",
-      "name": "מכבי עספיא",
-      "games": 4,
-      "wins": 0,
-      "draws": 0,
-      "losses": 4,
-      "gf": 5,
-      "ga": 25,
-      "gd": -20,
-      "points": 0
     },
     {
       "rank": 18,
@@ -5222,13 +5222,13 @@
       "rank": 19,
       "id": "68b5d99c1348fa686c13b7ac",
       "name": "מכבי עתלית צו פיוס",
-      "games": 6,
+      "games": 7,
       "wins": 0,
       "draws": 0,
-      "losses": 6,
-      "gf": 8,
-      "ga": 59,
-      "gd": -51,
+      "losses": 7,
+      "gf": 11,
+      "ga": 65,
+      "gd": -54,
       "points": 0
     }
   ],
