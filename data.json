@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-25T11:13:29.990Z",
+  "fetchedAt": "2026-12-25T15:53:32.590Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1233,18 +1233,18 @@
       "id": "6acc33149878872a9639e8c7",
       "date": "2026-12-25T10:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b882",
         "pid": 8016,
         "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68b5d99c1348fa686c13b845",
         "pid": 2235,
         "name": "הפועל קש",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -5014,14 +5014,14 @@
       "rank": 3,
       "id": "68b5d99c1348fa686c13b882",
       "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-      "games": 7,
+      "games": 8,
       "wins": 5,
-      "draws": 1,
+      "draws": 2,
       "losses": 1,
-      "gf": 24,
-      "ga": 9,
+      "gf": 25,
+      "ga": 10,
       "gd": 15,
-      "points": 16
+      "points": 17
     },
     {
       "rank": 4,
@@ -5170,14 +5170,14 @@
       "rank": 15,
       "id": "68b5d99c1348fa686c13b845",
       "name": "הפועל קש",
-      "games": 6,
+      "games": 7,
       "wins": 1,
-      "draws": 1,
+      "draws": 2,
       "losses": 4,
-      "gf": 15,
-      "ga": 23,
+      "gf": 16,
+      "ga": 24,
       "gd": -8,
-      "points": 4
+      "points": 5
     },
     {
       "rank": 16,
