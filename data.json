@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-26T09:58:31.840Z",
+  "fetchedAt": "2026-12-26T10:03:27.592Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -5116,6 +5116,19 @@
     },
     {
       "rank": 11,
+      "id": "68b5d99c1348fa686c13b8a9",
+      "name": "הפועל עפולה",
+      "games": 6,
+      "wins": 3,
+      "draws": 1,
+      "losses": 2,
+      "gf": 22,
+      "ga": 19,
+      "gd": 3,
+      "points": 10
+    },
+    {
+      "rank": 12,
       "id": "68ccd70d1b7b720e589fa2bd",
       "name": "אהלי טמרה",
       "games": 6,
@@ -5128,29 +5141,16 @@
       "points": 9
     },
     {
-      "rank": 12,
-      "id": "68b5d99c1348fa686c13b8a9",
-      "name": "הפועל עפולה",
-      "games": 5,
-      "wins": 2,
-      "draws": 1,
-      "losses": 2,
-      "gf": 16,
-      "ga": 17,
-      "gd": -1,
-      "points": 7
-    },
-    {
       "rank": 13,
       "id": "68b5d99c1348fa686c13b82e",
       "name": "הפועל עירוני כרמיאל",
-      "games": 7,
+      "games": 8,
       "wins": 1,
       "draws": 3,
-      "losses": 3,
-      "gf": 20,
-      "ga": 17,
-      "gd": 3,
+      "losses": 4,
+      "gf": 22,
+      "ga": 23,
+      "gd": -1,
       "points": 6
     },
     {
