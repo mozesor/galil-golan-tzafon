@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-25T15:53:32.590Z",
+  "fetchedAt": "2026-12-26T09:58:31.840Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1251,18 +1251,18 @@
       "id": "6acc33149878872a9639e8d2",
       "date": "2026-12-26T08:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b82e",
         "pid": 5906,
         "name": "הפועל עירוני כרמיאל",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68b5d99c1348fa686c13b8a9",
         "pid": 2150,
         "name": "הפועל עפולה",
-        "goals": null
+        "goals": 6
       }
     },
     {
