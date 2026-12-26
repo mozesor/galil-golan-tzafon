@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-26T10:03:27.592Z",
+  "fetchedAt": "2026-12-26T21:18:32.905Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1269,18 +1269,18 @@
       "id": "6acc33149878872a9639e8c0",
       "date": "2026-12-26T16:30:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b812",
         "pid": 6161,
         "name": "ביתר נהריה צו פיוס",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68b5d99c1348fa686c13b888",
         "pid": 6896,
         "name": "מ.ס. חיפה רובי שפירא",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -5012,6 +5012,19 @@
     },
     {
       "rank": 3,
+      "id": "68b5d99c1348fa686c13b812",
+      "name": "ביתר נהריה צו פיוס",
+      "games": 8,
+      "wins": 6,
+      "draws": 0,
+      "losses": 2,
+      "gf": 32,
+      "ga": 13,
+      "gd": 19,
+      "points": 18
+    },
+    {
+      "rank": 4,
       "id": "68b5d99c1348fa686c13b882",
       "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
       "games": 8,
@@ -5022,19 +5035,6 @@
       "ga": 10,
       "gd": 15,
       "points": 17
-    },
-    {
-      "rank": 4,
-      "id": "68b5d99c1348fa686c13b812",
-      "name": "ביתר נהריה צו פיוס",
-      "games": 7,
-      "wins": 5,
-      "draws": 0,
-      "losses": 2,
-      "gf": 30,
-      "ga": 13,
-      "gd": 17,
-      "points": 15
     },
     {
       "rank": 5,
@@ -5092,13 +5092,13 @@
       "rank": 9,
       "id": "68b5d99c1348fa686c13b888",
       "name": "מ.ס. חיפה רובי שפירא",
-      "games": 6,
+      "games": 7,
       "wins": 3,
       "draws": 2,
-      "losses": 1,
+      "losses": 2,
       "gf": 24,
-      "ga": 15,
-      "gd": 9,
+      "ga": 17,
+      "gd": 7,
       "points": 11
     },
     {
