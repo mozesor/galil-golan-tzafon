@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-28T12:33:39.827Z",
+  "fetchedAt": "2026-12-28T19:33:34.123Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -1287,36 +1287,36 @@
       "id": "6acc33149878872a9639e8cf",
       "date": "2026-12-28T15:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b8a3",
         "pid": 5012,
         "name": "הפועל מטה אשר צו פיוס",
-        "goals": null
+        "goals": 7
       },
       "away": {
         "id": "68ccd7061b7b720e589f9e2a",
         "pid": 2126,
         "name": "הפועל מ.א. משגב צו פיוס",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": "6acc33149878872a9639e8cd",
       "date": "2026-12-28T17:30:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68b5d99c1348fa686c13b7ad",
         "pid": 3674,
         "name": "מ.כ. גליל גולן צפון",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68b5d99c1348fa686c13b7a6",
         "pid": 3681,
         "name": "מ.כ הפועל גלבוע צו פיוס",
-        "goals": null
+        "goals": 5
       },
       "ifa": {
         "date": "2026-12-26",
@@ -4986,6 +4986,19 @@
   "standings": [
     {
       "rank": 1,
+      "id": "68b5d99c1348fa686c13b7a6",
+      "name": "מ.כ הפועל גלבוע צו פיוס",
+      "games": 7,
+      "wins": 7,
+      "draws": 0,
+      "losses": 0,
+      "gf": 41,
+      "ga": 10,
+      "gd": 31,
+      "points": 21
+    },
+    {
+      "rank": 2,
       "id": "68b5d99c1348fa686c13b7d9",
       "name": "בני סכנין",
       "games": 8,
@@ -4996,19 +5009,6 @@
       "ga": 18,
       "gd": 19,
       "points": 19
-    },
-    {
-      "rank": 2,
-      "id": "68b5d99c1348fa686c13b7a6",
-      "name": "מ.כ הפועל גלבוע צו פיוס",
-      "games": 6,
-      "wins": 6,
-      "draws": 0,
-      "losses": 0,
-      "gf": 36,
-      "ga": 8,
-      "gd": 28,
-      "points": 18
     },
     {
       "rank": 3,
@@ -5040,26 +5040,26 @@
       "rank": 5,
       "id": "68b5d99c1348fa686c13b8a3",
       "name": "הפועל מטה אשר צו פיוס",
-      "games": 7,
-      "wins": 4,
+      "games": 8,
+      "wins": 5,
       "draws": 1,
       "losses": 2,
-      "gf": 40,
+      "gf": 47,
       "ga": 14,
-      "gd": 26,
-      "points": 13
+      "gd": 33,
+      "points": 16
     },
     {
       "rank": 6,
       "id": "68b5d99c1348fa686c13b7ad",
       "name": "מ.כ. גליל גולן צפון",
-      "games": 7,
+      "games": 8,
       "wins": 4,
       "draws": 1,
-      "losses": 2,
-      "gf": 28,
-      "ga": 15,
-      "gd": 13,
+      "losses": 3,
+      "gf": 30,
+      "ga": 20,
+      "gd": 10,
       "points": 13
     },
     {
@@ -5209,13 +5209,13 @@
       "rank": 18,
       "id": "68ccd7061b7b720e589f9e2a",
       "name": "הפועל מ.א. משגב צו פיוס",
-      "games": 5,
+      "games": 6,
       "wins": 0,
       "draws": 0,
-      "losses": 5,
+      "losses": 6,
       "gf": 4,
-      "ga": 26,
-      "gd": -22,
+      "ga": 33,
+      "gd": -29,
       "points": 0
     },
     {
