@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ב' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2027-01-01T02:36:10.022Z",
+  "fetchedAt": "2027-01-01T13:03:43.104Z",
   "teams": [
     {
       "id": "68b5d99c1348fa686c13b82e",
@@ -9106,13 +9106,14 @@
         "home": {
           "pid": 7460,
           "name": "מכבי ע. קרית אתא",
-          "goals": null
+          "goals": 2
         },
         "away": {
           "pid": 4666,
           "name": "בני יהודה ת'א",
-          "goals": null
-        }
+          "goals": 5
+        },
+        "unofficial": true
       },
       {
         "id": "6b2dd2db89156e447b20ae53",
